@@ -1,0 +1,10 @@
+# VS Code configuration directory
+.vscode/
+
+# OS metadata files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log files
+*.log

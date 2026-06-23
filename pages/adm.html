@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConectaPro - Administração</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <!-- Ícone 1: SVG Logo -->
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+            </svg>
+            ConectaPro
+        </div>
+        <nav>
+            <ul>
+                <li><a href="../index.html#inicio">Início</a></li>
+                <li><a href="../index.html#como-funciona">Como Funciona</a></li>
+                <li><a href="../index.html#mentores">Mentores</a></li>
+                <li><a href="../index.html#contato">Contato</a></li>
+                <li><a href="adm.html" class="active">Adm</a></li>
+            </ul>
+        </nav>
+        <a href="login.html" class="btn">Login / Cadastro</a>
+    </header>
+
+    <main>
+        <section class="admin-section">
+            <h1>Administração de Usuários</h1>
+            
+            <form id="form-cadastro" class="admin-form">
+                <div class="form-group">
+                    <label for="nome">Nome do Usuário</label>
+                    <input type="text" id="nome" name="nome" required placeholder="Digite o nome do usuário">
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required placeholder="Digite o e-mail do usuário">
+                </div>
+                <div class="btn-group">
+                    <button type="submit" class="admin-btn">Cadastrar</button>
+                    <button type="button" id="btn-limpar" class="admin-btn btn-clear">Limpar Campos</button>
+                </div>
+            </form>
+
+            <div class="search-container">
+                <input type="text" id="campo-pesquisa" placeholder="Pesquisar por nome ou e-mail...">
+                <button type="button" id="btn-pesquisar" class="admin-btn">Pesquisar</button>
+            </div>
+
+            <ul id="lista-usuarios">
+                <!-- Itens serão renderizados aqui dinamicamente pelo JavaScript -->
+            </ul>
+
+            <div class="delete-all-container">
+                <button type="button" id="btn-excluir-tudo" class="admin-btn btn-delete">Excluir Todos os Itens</button>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contato">
+        <div class="footer-section">
+            <h3 style="font-family: var(--font-title, 'Inter');">ConectaPro</h3>
+            <p>Educação que transforma.<br>Conectando futuros.</p>
+        </div>
+
+        <div class="footer-section">
+            <h3 style="font-family: var(--font-title, 'Inter');">Currículo dos Integrantes</h3>
+            <a href="https://xia0o0.github.io/curriculo/" target="_blank">Thiago - Desenvolvedor Front-End</a>
+            <a href="https://henriquemarcsfhy.github.io/meu-curriculo/" target="_blank">Henrique - Desenvolvedor
+                Front-End</a>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2026 ConectaPro. Todos os direitos reservados. Projeto Acadêmico.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
